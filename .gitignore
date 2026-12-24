@@ -1,6 +1,10 @@
-*.log
-log-principal.txt
-.env
-*.key
+# SSH y credenciales
+.ssh/
+id_ed25519
+id_ed25519.pub
 *.pem
-*.sh
+*.key
+.env
+
+# Resultados de auditoría
+log-principal.txt
